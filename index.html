@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahmeny - Learn Smart</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f7ff;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        header {
+            background-color: #4a6cf7;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .nav-buttons button {
+            margin-left: 10px;
+            padding: 10px 18px;
+            background-color: white;
+            color: #4a6cf7;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .nav-buttons button:hover {
+            background-color: #e2e6ff;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(to bottom, #4a6cf7, #7ea1ff);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* CONTENT FEED (TikTok-style scrolling) */
+        .feed-container {
+            padding: 40px;
+        }
+
+        .video-card {
+            background-color: white;
+            padding: 20px;
+            margin: 25px auto;
+            width: 80%;
+            max-width: 700px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .video-card h3 {
+            margin-top: 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #4a6cf7;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Fahmeny</h1>
+    <div class="nav-buttons">
+        <button onclick="scrollToFeed()">Explore Lessons</button>
+        <button onclick="window.location.href='sat-act-est.html'">SAT/ACT/EST Prep</button>
+    </div>
+</header>
+
+<section class="hero">
+    <h2>Learn Anything. Anytime. Anywhere.</h2>
+    <p>Students and teachers from around the world share short, powerful educational lessons.</p>
+</section>
+
+<section class="feed-container" id="feed">
+    <div class="video-card">
+        <h3>📘 Math – Quadratic Formula Explained</h3>
+        <p>Uploaded by: Miss Sara (Cairo International School)</p>
+    </div>
+
+    <div class="video-card">
+        <h3>🌍 Geography – Understanding Plate Tectonics</h3>
+        <p>Uploaded by: Mr. John (London Academy)</p>
+    </div>
+
+    <div class="video-card">
+        <h3>🧪 Chemistry – Acids & Bases Basics</h3>
+        <p>Uploaded by: Ms. Amina (Dubai Scholars School)</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Fahmeny — Global Learning For Everyone
+</footer>
+
+<script>
+    function scrollToFeed() {
+        document.getElementById("feed").scrollIntoView({ behavior: "smooth" });
+    }
+</script>
+
+</body>
+</html>
